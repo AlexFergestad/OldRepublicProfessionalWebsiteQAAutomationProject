@@ -114,6 +114,6 @@ class WWS_Financial_Institutions:
         expect(self.excess_paragraph).to_be_visible()
         expect(self.excess_paragraph).to_contain_text("provides excess capacity across its lines of business for financial institutions")
         expect(self.excess_paragraph).to_contain_text("layered program structures above underlying primary coverage")
-
+        expect(self.excess_paragraph).to_contain_text("Contact our team of insurance experts to learn more")
 
 
