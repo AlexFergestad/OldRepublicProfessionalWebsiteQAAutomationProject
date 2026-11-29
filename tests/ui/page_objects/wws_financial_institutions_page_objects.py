@@ -93,3 +93,7 @@ class WWS_Financial_Institutions:
         self.view_epl_coverage_details_button.click()
         expect(self.page).to_have_url("https://www.orprofessional.com/coverages/employment-practices-liability")
         self.page.go_back()
+
+
+
+        
