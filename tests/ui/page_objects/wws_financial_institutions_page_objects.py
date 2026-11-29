@@ -30,6 +30,7 @@ class WWS_Financial_Institutions:
         self.view_fiduciary_coverage_details_button = page.get_by_role("button", name="View Fiduciary Coverage Details", exact=True)
         self.excess_paragraph = page.get_by_role("heading", name="Excess", exact=True).locator("xpath=following-sibling::p[1]")
         self.view_excess_coverage_details_button = page.get_by_role("button", name="View Excess Coverage Details", exact=True)
+        self.fidelity_bonds_paragraph = page.get_by_role("heading", name="Fidelity Bonds", exact=True).locator("xpath=following-sibling::p[1]")
 
 
     def open_page(self):
@@ -127,4 +128,3 @@ class WWS_Financial_Institutions:
         self.page.wait_for_load_state("domcontentloaded")
 
         # Fidelity Bonds Tile
-        
