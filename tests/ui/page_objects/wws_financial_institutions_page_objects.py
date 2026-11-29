@@ -82,4 +82,5 @@ class WWS_Financial_Institutions:
 
         # Employment Practices Liability Tile
         expect(self.epl_paragraph).to_be_visible()
+        expect(self.epl_paragraph).to_contain_text("provides Employment Practices Liability coverage for financial institutions")
 
