@@ -107,4 +107,4 @@ class WWS_Financial_Institutions:
         self.view_fiduciary_coverage_details_button.click()
         expect(self.page).to_have_url("https://www.orprofessional.com/coverages/fiduciary-liability")
         self.page.go_back()
-    self.page.wait_for_load_state("domcontentloaded")
+        self.page.wait_for_load_state("domcontentloaded")
