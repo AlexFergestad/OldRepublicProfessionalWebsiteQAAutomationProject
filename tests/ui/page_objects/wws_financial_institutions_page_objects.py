@@ -81,4 +81,5 @@ class WWS_Financial_Institutions:
         self.page.go_back()
 
         # Employment Practices Liability Tile
+        expect(self.epl_paragraph).to_be_visible()
 
