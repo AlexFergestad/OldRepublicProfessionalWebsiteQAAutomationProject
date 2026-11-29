@@ -84,3 +84,4 @@ class WWS_Financial_Institutions:
         expect(self.epl_paragraph).to_be_visible()
         expect(self.epl_paragraph).to_contain_text("provides Employment Practices Liability coverage for financial institutions")
         expect(self.epl_paragraph).to_contain_text("standalone basis or through InvestPRO")
+        expect(self.epl_paragraph).to_contain_text("help determine the right approach for your organization")
