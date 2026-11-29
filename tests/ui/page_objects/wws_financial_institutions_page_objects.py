@@ -95,4 +95,7 @@ class WWS_Financial_Institutions:
         self.page.go_back()
 
         # Fiduciary Liability Tile
-
+        expect(self.fiduciary_paragraph).to_be_visible()
+        expect(self.fiduciary_paragraph).to_contain_text("provides Fiduciary Liability primary coverage on a standalone basis")
+        expect(self.fiduciary_paragraph).to_contain_text("administration of employee benefit plans")
+        expect(self.fiduciary_paragraph).to_contain_text("plan responsibilities and related obligations")
