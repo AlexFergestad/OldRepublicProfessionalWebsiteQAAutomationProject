@@ -86,3 +86,10 @@ class WWS_Financial_Institutions:
         expect(self.epl_paragraph).to_contain_text("provides Employment Practices Liability coverage for financial institutions")
         expect(self.epl_paragraph).to_contain_text("standalone basis or through InvestPRO")
         expect(self.epl_paragraph).to_contain_text("help determine the right approach for your organization")
+
+        expect(self.view_epl_coverage_details_button).to_have_attribute(
+            "href", "https://www.orprofessional.com/coverages/employment-practices-liability"
+        )
+        self.view_epl_coverage_details_button.click()
+        expect(self.page).to_have_url("https://www.orprofessional.com/coverages/employment-practices-liability")
+        self.page.go_back()
