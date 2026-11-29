@@ -25,6 +25,7 @@ class WWS_Financial_Institutions:
         self.do_paragraph = page.get_by_role("heading", name="Directors & Officers Liability", exact=True).locator("xpath=following-sibling::p[1]")
         self.view_do_coverage_details_button = page.get_by_role("button", name="View D&O Coverage Details", exact=True)
         self.epl_paragraph = page.get_by_role("heading", name="Employment Practices Liability", exact=True).locator("xpath=following-sibling::p[1]")
+        self.view_epl_coverage_details_button = page.get_by_role("button", name="View EPL Coverage Details", exact=True)
 
 
     def open_page(self):
