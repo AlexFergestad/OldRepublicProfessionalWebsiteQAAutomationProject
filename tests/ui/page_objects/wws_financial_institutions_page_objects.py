@@ -29,8 +29,8 @@ class WWS_Financial_Institutions:
         self.fiduciary_paragraph = page.get_by_role("heading", name="Fiduciary Liability", exact=True).locator("xpath=following-sibling::p[1]")
         self.view_fiduciary_coverage_details_button = page.get_by_role("button", name="View Fiduciary Coverage Details", exact=True)
         self.excess_paragraph = page.get_by_role("heading", name="Excess", exact=True).locator("xpath=following-sibling::p[1]")
+        self.view_excess_coverage_details_button = page.get_by_role("button", name="View Excess Coverage Details", exact=True)
 
-        
 
     def open_page(self):
         self.page.goto(self.page_url)
