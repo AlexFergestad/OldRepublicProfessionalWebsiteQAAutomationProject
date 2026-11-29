@@ -101,4 +101,10 @@ class WWS_Financial_Institutions:
         expect(self.fiduciary_paragraph).to_contain_text("administration of employee benefit plans")
         expect(self.fiduciary_paragraph).to_contain_text("plan responsibilities and related obligations")
 
-
+        expect(self.view_fiduciary_coverage_details_button).to_have_attribute(
+        "href", "https://www.orprofessional.com/coverages/fiduciary-liability"
+        )
+        self.view_fiduciary_coverage_details_button.click()
+        expect(self.page).to_have_url("https://www.orprofessional.com/coverages/fiduciary-liability")
+        self.page.go_back()
+    self.page.wait_for_load_state("domcontentloaded")
