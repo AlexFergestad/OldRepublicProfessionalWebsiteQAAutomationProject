@@ -99,3 +99,5 @@ class WWS_Financial_Institutions:
         expect(self.fiduciary_paragraph).to_contain_text("provides Fiduciary Liability primary coverage on a standalone basis")
         expect(self.fiduciary_paragraph).to_contain_text("administration of employee benefit plans")
         expect(self.fiduciary_paragraph).to_contain_text("plan responsibilities and related obligations")
+
+    
