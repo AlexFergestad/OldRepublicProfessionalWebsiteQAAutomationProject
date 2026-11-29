@@ -111,6 +111,7 @@ class WWS_Financial_Institutions:
         self.page.wait_for_load_state("domcontentloaded")
 
         # Excess Tile
+        expect(self.excess_paragraph).to_be_visible()
 
 
 
