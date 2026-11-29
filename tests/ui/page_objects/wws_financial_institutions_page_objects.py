@@ -133,5 +133,11 @@ class WWS_Financial_Institutions:
         expect(self.fidelity_bonds_paragraph).to_contain_text("dishonest or fraudulent acts")
         expect(self.fidelity_bonds_paragraph).to_contain_text("internal controls")
 
-
+        expect(self.view_crime_fidelity_coverage_details_button).to_have_attribute(
+        "href", "https://www.orprofessional.com/coverages/crime-and-fidelity"
+        )
+        self.view_crime_fidelity_coverage_details_button.click()
+        expect(self.page).to_have_url("https://www.orprofessional.com/coverages/crime-and-fidelity")
+        self.page.go_back()
+        self.page.wait_for_load_state("domcontentloaded")
 
