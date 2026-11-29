@@ -112,6 +112,7 @@ class WWS_Financial_Institutions:
 
         # Excess Tile
         expect(self.excess_paragraph).to_be_visible()
+        expect(self.excess_paragraph).to_contain_text("provides excess capacity across its lines of business for financial institutions")
 
 
 
