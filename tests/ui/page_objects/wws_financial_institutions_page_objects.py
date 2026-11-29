@@ -118,4 +118,10 @@ class WWS_Financial_Institutions:
         expect(self.excess_paragraph).to_contain_text("layered program structures above underlying primary coverage")
         expect(self.excess_paragraph).to_contain_text("Contact our team of insurance experts to learn more")
 
-
+        expect(self.view_excess_coverage_details_button).to_have_attribute(
+        "href", "https://www.orprofessional.com/coverages/solutions/excess"
+    )
+        self.view_excess_coverage_details_button.click()
+        expect(self.page).to_have_url("https://www.orprofessional.com/coverages/solutions/excess")
+        self.page.go_back()
+        self.page.wait_for_load_state("domcontentloaded")
