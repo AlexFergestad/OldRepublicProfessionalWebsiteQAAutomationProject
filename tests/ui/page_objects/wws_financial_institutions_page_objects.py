@@ -125,3 +125,4 @@ class WWS_Financial_Institutions:
         expect(self.page).to_have_url("https://www.orprofessional.com/coverages/solutions/excess")
         self.page.go_back()
         self.page.wait_for_load_state("domcontentloaded")
+
