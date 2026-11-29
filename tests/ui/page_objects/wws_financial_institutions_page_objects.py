@@ -132,3 +132,6 @@ class WWS_Financial_Institutions:
         expect(self.fidelity_bonds_paragraph).to_contain_text("provides Fidelity Bonds for financial institutions")
         expect(self.fidelity_bonds_paragraph).to_contain_text("dishonest or fraudulent acts")
         expect(self.fidelity_bonds_paragraph).to_contain_text("internal controls")
+
+
+
