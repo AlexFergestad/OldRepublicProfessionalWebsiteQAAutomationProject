@@ -61,10 +61,13 @@ def test_wws_financial_institutions_page_coverage_area_tiles(page: Page, base_ur
     financial_institutions.verify_coverage_area_tiles()
 
 
-"""TC-006: Verify"""
+"""TC-006: Verify the Connect With Us section on the Who We Serve Financial Institutions page."""
 @pytest.mark.ui
-@pytest.mark.wws_private_companies
+@pytest.mark.wws_financial_institutions
 def test_connect_with_us_section(page: Page, base_url: str):
-    private_companies = WWS_Private_Companies(page, base_url)
-    private_companies.open_page()
-    private_companies.verify_connect_with_section()
+    financial_institutions = WWS_Financial_Institutions(page, base_url)
+    financial_institutions.open_page()
+    financial_institutions.verify_connect_with_section()
+
+
+
