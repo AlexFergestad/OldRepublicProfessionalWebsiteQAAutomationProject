@@ -34,8 +34,7 @@ class WWS_Financial_Institutions:
         self.view_crime_fidelity_coverage_details_button = page.get_by_role("button", name="View Crime/Fidelity Coverage Details", exact=True)
 
         # Connect With Us section locators
-        self.view_financial_institutions_underwriters_btn = page.get_by_role(
-                    "button", name="View Financial Institutions Underwriters", exact=True)
+        self.view_financial_institutions_underwriters_btn = page.get_by_role("button", name="View Financial Institutions Underwriters", exact=True)
 
     def open_page(self):
         self.page.goto(self.page_url)
