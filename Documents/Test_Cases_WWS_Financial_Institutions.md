@@ -80,3 +80,4 @@
 
 
 
+test_wws_financial_institutions_page_coverage_area_tiles
