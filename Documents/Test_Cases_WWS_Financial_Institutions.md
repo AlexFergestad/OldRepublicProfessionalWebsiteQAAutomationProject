@@ -79,5 +79,23 @@
 **Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_wws_financial_institutions_page_intro_paragraphs`)
 
 
+# TC-005:
+**Priority**: High
+**Type**: Functional/Smoke
+**Preconditions**:
+- Have an internet-connected computer and a supported web browser.
 
-test_wws_financial_institutions_page_coverage_area_tiles
+### Steps to Reproduce:
+1. Navigate to https://www.oldrepublicpro.com/who-we-serve/financial-institutions.
+2. Wait for the page to load.
+
+### Expected Result:
+- The page loads.
+- The left paragraph says "Old Republic Professional's dedicated Financial Institutions team".
+- The right paragraph says "Backed by decades of underwriting expertise".
+
+
+### Actual Result:
+**Status**: ✅ Pass
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_wws_financial_institutions_page_intro_paragraphs`)
+
