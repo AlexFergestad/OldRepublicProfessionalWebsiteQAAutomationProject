@@ -62,3 +62,9 @@ def test_wws_financial_institutions_page_coverage_area_tiles(page: Page, base_ur
 
 
 """TC-006: Verify"""
+@pytest.mark.ui
+@pytest.mark.wws_private_companies
+def test_connect_with_us_section(page: Page, base_url: str):
+    private_companies = WWS_Private_Companies(page, base_url)
+    private_companies.open_page()
+    private_companies.verify_connect_with_section()
