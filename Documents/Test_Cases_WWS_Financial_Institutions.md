@@ -92,7 +92,8 @@
 
 ### Expected Result:
 - The page loads.
-- 
+- All five tiles text are correct.
+- All five tiles links navigate to the correct webpage/url.
 
 
 ### Actual Result:
