@@ -88,6 +88,7 @@
 ### Steps to Reproduce:
 1. Navigate to https://www.oldrepublicpro.com/who-we-serve/financial-institutions.
 2. Wait for the page to load.
+3. Click all five tile links.
 
 ### Expected Result:
 - The page loads.
