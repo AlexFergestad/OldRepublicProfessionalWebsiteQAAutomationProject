@@ -61,3 +61,4 @@ def test_wws_financial_institutions_page_coverage_area_tiles(page: Page, base_ur
     financial_institutions.verify_coverage_area_tiles()
 
 
+"""TC-006: Verify"""
