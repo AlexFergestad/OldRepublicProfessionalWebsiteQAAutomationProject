@@ -141,5 +141,5 @@ class WWS_Financial_Institutions:
         self.page.go_back()
         self.page.wait_for_load_state("domcontentloaded")
 
-
+    def verify_connect_with_section(self):
 
