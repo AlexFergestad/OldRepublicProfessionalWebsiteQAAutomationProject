@@ -144,8 +144,8 @@ class WWS_Financial_Institutions:
     def verify_connect_with_section(self):
         expect(self.page.get_by_role("heading", name="Connect With Us")).to_be_visible()
         expect(self.view_private_company_underwriters_btn).to_be_visible()
-        self.view_private_company_underwriters_btn.click()
-        expect(self.page).to_have_url("https://www.orprofessional.com/team?filter=private-company-underwriters")
+        self.view_financial_institutions_underwriters_btn.click()
+        expect(self.page).to_have_url("https://www.orprofessional.com/team?filter=financial-institutions")
                 
         # Waits for the page to load and the animation to end
         self.page.wait_for_timeout(2000)
