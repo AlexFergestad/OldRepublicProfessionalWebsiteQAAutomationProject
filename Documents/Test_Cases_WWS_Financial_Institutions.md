@@ -101,7 +101,7 @@
 **Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_wws_financial_institutions_page_coverage_area_tiles`)
 
 
-# TC-006:
+# TC-006: Verify the Connect With Us Section on the Who We Serve Financial Institutions page.
 **Priority**: High
 **Type**: Functional/Smoke
 **Preconditions**:
