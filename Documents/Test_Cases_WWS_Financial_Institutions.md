@@ -120,5 +120,5 @@
 
 ### Actual Result:
 **Status**: ✅ Pass
-**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_wws_financial_institutions_page_coverage_area_tiles`)
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_connect_with_us_section`)
 
