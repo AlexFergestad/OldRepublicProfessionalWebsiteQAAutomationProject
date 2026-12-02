@@ -39,6 +39,7 @@ class WWS_Financial_Institutions:
         # Segments We Serve Tiles locators
         self.private_companies_tile = page.get_by_role("link", name="Private Companies", exact=True)
         self.public_companies_tile = page.get_by_role("link", name="Public Companies", exact=True)
+        self.not_for_profit_entities_tile = page.get_by_role("link", name="Not-for-Profit Entities", exact=True)
 
     def open_page(self):
         self.page.goto(self.page_url)
