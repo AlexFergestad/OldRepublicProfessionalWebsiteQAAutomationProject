@@ -114,6 +114,7 @@
 
 ### Expected Result:
 - The page loads.
+- The Connect With Us title and sub paragraph is correct.
 
 
 
