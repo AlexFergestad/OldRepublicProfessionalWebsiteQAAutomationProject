@@ -136,8 +136,7 @@
 
 ### Expected Result:
 - The page loads.
-- The Connect With Us title and sub paragraph is correct.
-- After clicking the button, it correctly navigates to url: "https://www.orprofessional.com/team?filter=financial-institutions-underwriters".
+- The 3 Tiles Navigate to the correct urls.
 
 
 ### Actual Result:
