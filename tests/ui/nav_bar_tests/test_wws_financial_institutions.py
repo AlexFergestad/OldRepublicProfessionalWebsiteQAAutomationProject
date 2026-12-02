@@ -79,5 +79,3 @@ def test_other_segments_we_serve_tiles(page: Page, base_url: str):
     financial_institutions.verify_other_segments_we_serve_tiles()
 
 
-
-
