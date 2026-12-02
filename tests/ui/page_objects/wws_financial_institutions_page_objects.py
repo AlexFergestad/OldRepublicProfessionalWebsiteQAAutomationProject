@@ -36,6 +36,10 @@ class WWS_Financial_Institutions:
         # Connect With Us section locators
         self.view_financial_institutions_underwriters_btn = page.get_by_role("button", name="View Financial Institutions Underwriters", exact=True)
 
+        # Segments We Serve Tiles locators
+        self.private_companies_tile = page.get_by_role("link", name="Private Companies", exact=True)
+        self.public_companies_tile = page.get_by_role("link", name="Public Companies", exact=True)
+
     def open_page(self):
         self.page.goto(self.page_url)
         self.page.wait_for_load_state("networkidle")
