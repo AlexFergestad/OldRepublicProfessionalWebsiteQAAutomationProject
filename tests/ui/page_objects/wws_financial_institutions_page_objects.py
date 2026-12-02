@@ -154,3 +154,5 @@ class WWS_Financial_Institutions:
         self.page.wait_for_timeout(2000)
         
         self.page.go_back()
+
+
