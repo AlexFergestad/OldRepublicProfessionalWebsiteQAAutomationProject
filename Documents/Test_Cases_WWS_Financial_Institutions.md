@@ -122,3 +122,23 @@
 **Status**: ✅ Pass
 **Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_connect_with_us_section`)
 
+# TC-007:
+**Priority**: High
+**Type**: Functional/Smoke
+**Preconditions**:
+- Have an internet-connected computer and a supported web browser.
+
+### Steps to Reproduce:
+1. Navigate to https://www.oldrepublicpro.com/who-we-serve/financial-institutions.
+2. Wait for the page to load.
+3. Click the "View Financial Institutions Underwriters" button.
+
+### Expected Result:
+- The page loads.
+- The Connect With Us title and sub paragraph is correct.
+- After clicking the button, it correctly navigates to url: "https://www.orprofessional.com/team?filter=financial-institutions-underwriters".
+
+
+### Actual Result:
+**Status**: ✅ Pass
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_connect_with_us_section`)
