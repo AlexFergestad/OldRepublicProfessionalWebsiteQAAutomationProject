@@ -122,6 +122,7 @@
 **Status**: ✅ Pass
 **Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_connect_with_us_section`)
 
+
 # TC-007: Verify the Other Segments We Serve Tiles on the Who We Serve Financial Institutions page.
 **Priority**: High
 **Type**: Functional/Smoke
