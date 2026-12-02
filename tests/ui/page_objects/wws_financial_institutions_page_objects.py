@@ -162,7 +162,36 @@ class WWS_Financial_Institutions:
 
 
     def verify_other_segments_we_serve_tiles(self):
+        expect(self.private_companies_tile).to_be_visible()
+        expect(self.private_companies_tile).to_have_attribute(
+            "href", re.compile(r"/who-we-serve/private-companies/?\?filter=financial-institutions(?:&|$)")
+        )
+        self.private_companies_tile.click()
+        self.page.wait_for_load_state("domcontentloaded")
+        expect(self.page).to_have_url(
+            re.compile(r"/who-we-serve/private-companies/?\?filter=financial-institutions(?:&|$)")
+        )
+        self.page.go_back()
+
+        expect(self.public_companies_tile).to_be_visible()
+        expect(self.public_companies_tile).to_have_attribute(
+            "href", re.compile(r"/who-we-serve/public-companies/?\?filter=financial-institutions(?:&|$)")
+        )
+        self.public_companies_tile.click()
+        self.page.wait_for_load_state("domcontentloaded")
+        expect(self.page).to_have_url(
+            re.compile(r"/who-we-serve/public-companies/?\?filter=financial-institutions(?:&|$)")
+        )
+        self.page.go_back()
+
+        expect(self.not_for_profit_entities_tile).to_be_visible()
+        expect(self.not_for_profit_entities_tile).to_have_attribute(
+            "href", re.compile(r"/who-we-serve/not-for-profit-entities/?\?filter=financial-institutions(?:&|$)")
+        )
+        self.not_for_profit_entities_tile.click()
+        self.page.wait_for_load_state("domcontentloaded")
+        expect(self.page).to_have_url(
+            re.compile(r"/who-we-serve/not-for-profit-entities/?\?filter=financial-institutions(?:&|$)")
+        )
 
 
-
-        
