@@ -100,3 +100,25 @@
 **Status**: ✅ Pass
 **Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_wws_financial_institutions_page_coverage_area_tiles`)
 
+
+# TC-006:
+**Priority**: High
+**Type**: Functional/Smoke
+**Preconditions**:
+- Have an internet-connected computer and a supported web browser.
+
+### Steps to Reproduce:
+1. Navigate to https://www.oldrepublicpro.com/who-we-serve/financial-institutions.
+2. Wait for the page to load.
+3. Click all five tile links.
+
+### Expected Result:
+- The page loads.
+- All five tiles text are correct.
+- All five tiles links navigate to the correct webpage/url.
+
+
+### Actual Result:
+**Status**: ✅ Pass
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_wws_financial_institutions_page_coverage_area_tiles`)
+
