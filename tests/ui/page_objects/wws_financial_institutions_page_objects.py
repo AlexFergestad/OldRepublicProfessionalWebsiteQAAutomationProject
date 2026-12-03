@@ -162,6 +162,7 @@ class WWS_Financial_Institutions:
 
 
     def verify_other_segments_we_serve_tiles(self):
+        self.private_companies_tile.scroll_into_view_if_needed()
         expect(self.private_companies_tile).to_be_visible()
         expect(self.private_companies_tile).to_have_attribute(
             "href", re.compile(r"/who-we-serve/private-companies/?\?filter=financial-institutions(?:&|$)")
