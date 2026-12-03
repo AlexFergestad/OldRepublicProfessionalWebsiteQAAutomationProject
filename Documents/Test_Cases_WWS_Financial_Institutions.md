@@ -144,7 +144,7 @@
 **Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_other_segments_we_serve_tiles`)
 
 
-# TC-00
+# TC-008: 
 **Priority**: High
 **Type**: Functional/Smoke
 **Preconditions**:
