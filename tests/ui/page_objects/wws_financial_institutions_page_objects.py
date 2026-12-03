@@ -37,9 +37,15 @@ class WWS_Financial_Institutions:
         self.view_financial_institutions_underwriters_btn = page.get_by_role("button", name="View Financial Institutions Underwriters", exact=True)
 
         # Segments We Serve Tiles locators
-        self.private_companies_tile = page.locator("xpath=ancestor::a[1]")
-        self.public_companies_tile = page.locator("xpath=ancestor::a[1]")
-        self.not_for_profit_entities_tile = page.locator("xpath=ancestor::a[1]")
+        # Tile titles
+        self.private_companies_tile = page.locator("span.pwr-image-box__title").filter(has_text="Private Companies").first
+        self.public_companies_tile = page.locator("span.pwr-image-box__title").filter(has_text="Public Companies").first
+        self.not_for_profit_entities_tile = page.locator("span.pwr-image-box__title").filter(has_text="Not-for-Profit Entities").first
+
+        # Tile links (the <a> wrapping each span, which carries the href)
+        self.private_companies_link = self.private_companies_tile.locator("xpath=ancestor::a[1]")
+        self.public_companies_link = self.public_companies_tile.locator("xpath=ancestor::a[1]")
+        self.not_for_profit_entities_link = self.not_for_profit_entities_tile.locator("xpath=ancestor::a[1]")
 
     def open_page(self):
         self.page.goto(self.page_url)
