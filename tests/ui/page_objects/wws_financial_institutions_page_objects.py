@@ -38,8 +38,8 @@ class WWS_Financial_Institutions:
 
         # Segments We Serve Tiles locators
         self.private_companies_tile = page.locator("span.pwr-image-box__title").filter(has_text="Private Companies").first
-        self.public_companies_tile = page.get_by_role("link", name="Public Companies", exact=True)
-        self.not_for_profit_entities_tile = page.get_by_role("link", name="Not-for-Profit Entities", exact=True)
+        self.public_companies_tile = page.locator("span.pwr-image-box__title").filter(has_text="Public Companies").first
+        self.not_for_profit_entities_tile = page.locator("span.pwr-image-box__title").filter(has_text="Not-for-Profit Entities").first
 
     def open_page(self):
         self.page.goto(self.page_url)
