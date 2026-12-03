@@ -37,7 +37,7 @@ class WWS_Financial_Institutions:
         self.view_financial_institutions_underwriters_btn = page.get_by_role("button", name="View Financial Institutions Underwriters", exact=True)
 
         # Segments We Serve Tiles locators
-        self.private_companies_tile = page.get_by_role("link", name="Private Companies", exact=True)
+        self.private_companies_tile = page.locator("span.pwr-image-box__title").filter(has_text="Private Companies").first
         self.public_companies_tile = page.get_by_role("link", name="Public Companies", exact=True)
         self.not_for_profit_entities_tile = page.get_by_role("link", name="Not-for-Profit Entities", exact=True)
 
