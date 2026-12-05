@@ -153,11 +153,13 @@
 ### Steps to Reproduce:
 1. Navigate to https://www.oldrepublicpro.com/who-we-serve/financial-institutions.
 2. Wait for the page to load.
-3. Click the 3 tiles.
+
 
 ### Expected Result:
-- The page loads.
-- The 3 Tiles Navigate to the correct urls.
+- Page load time is less than 3,000 ms.
+- First Contentful Paint is less than 2,000 ms.
+- Largest Contentful Paint is less than 2,500 ms when the browser provides the metric.
+- Cumulative Layout Shift is less than 0.1.
 
 
 ### Actual Result:
