@@ -88,4 +88,4 @@ def test_wws_financial_institutions_page_performance(page: Page, base_url: str):
     financial_institutions.verify_page_performance()
 
 
-"""TC-009: """
+"""TC-009: Verify Accessibility of the Financial Institutions Companies Page."""
