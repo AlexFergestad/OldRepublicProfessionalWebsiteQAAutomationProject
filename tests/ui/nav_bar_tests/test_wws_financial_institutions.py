@@ -92,3 +92,7 @@ def test_wws_financial_institutions_page_performance(page: Page, base_url: str):
 @pytest.mark.ui
 @pytest.mark.wws_financial_institutions
 def test_wws_financial_institutions_page_accessibility(page: Page, base_url: str):
+
+
+
+
