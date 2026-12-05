@@ -164,6 +164,6 @@
 
 ### Actual Result:
 **Status**: ✅ Pass
-**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_other_segments_we_serve_tiles`)
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions.py::test_wws_financial_institutions_page_performance`)
 
 
