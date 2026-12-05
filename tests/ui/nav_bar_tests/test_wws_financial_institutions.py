@@ -80,3 +80,4 @@ def test_other_segments_we_serve_tiles(page: Page, base_url: str):
 
 
 """TC-008: Verify Performance of the Financial Institutions Companies Page."""
+@pytest.mark.ui
