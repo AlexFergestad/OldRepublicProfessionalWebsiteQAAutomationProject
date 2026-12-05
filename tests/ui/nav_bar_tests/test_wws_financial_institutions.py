@@ -90,5 +90,5 @@ def test_wws_financial_institutions_page_performance(page: Page, base_url: str):
 
 """TC-009: Verify Accessibility of the Financial Institutions Companies Page."""
 @pytest.mark.ui
-
+@pytest.mark.wws_financial_institutions
 
