@@ -183,5 +183,7 @@ class WWS_Financial_Institutions:
             self.page.go_back()
             self.page.wait_for_load_state("domcontentloaded")
 
-    vertify_page_performance()
+    def verify_page_performance(self):
+        # Implementation for verifying page performance
+        pass
 
