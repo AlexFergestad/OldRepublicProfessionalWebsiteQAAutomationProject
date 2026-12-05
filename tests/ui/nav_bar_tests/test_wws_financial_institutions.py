@@ -84,3 +84,4 @@ def test_other_segments_we_serve_tiles(page: Page, base_url: str):
 @pytest.mark.wws_financial_institutions
 def test_wws_financial_institutions_page_performance(page: Page, base_url: str):
     financial_institutions = WWS_Financial_Institutions(page, base_url)
+    financial_institutions.open_page()
