@@ -15,6 +15,6 @@ has the expected , performance, and accessibility.
 """TC-001: Verify the Who We Serve Not For Profit Entities page loads correctly."""
 @pytest.mark.ui
 @pytest.mark.wws_not_for_profit_entities
-
+def test_wws_not_for_profit_entities_page_loads(page: Page, base_url):
 
 
