@@ -246,7 +246,7 @@ class WWS_Financial_Institutions:
             f"got: {cumulative_layout_shift:.3f}"
         )
 
-
+    def verify_accessibility(self):
 
 
 
