@@ -1,5 +1,8 @@
 import re
 
+from axe_playwright_python.sync_playwright import Axe
+from playwright.sync_api import Page, expect
+
 class WWS_Not_For_Profit_Entities:
     PAGE_PATH = "/who-we-serve/not-for-profit-entities"
 
