@@ -1,6 +1,8 @@
 import pytest
 from playwright.sync_api import Page
 
+from tests.ui.page_objects.wws_nfp_entities_page_objects import WWS_Not_For_Profit_Entities
+
 """
 
 Who We Serve Not For Profit Entities Page UI Tests
