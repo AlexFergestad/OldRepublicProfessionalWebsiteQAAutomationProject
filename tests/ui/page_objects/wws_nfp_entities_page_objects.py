@@ -15,5 +15,7 @@ class WWS_Not_For_Profit_Entities:
             "heading", name="Not-for-profit Entities", exact=True
         )
 
-
-        
+    
+    def open_page(self):
+        self.page.goto(self.page_url)
+        self.page.wait_for_load_state("networkidle")
