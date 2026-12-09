@@ -12,5 +12,5 @@ class WWS_Not_For_Profit_Entities:
 
         self.page_url = f"{base_url.rstrip('/')}{self.PAGE_PATH}"
         self.page_heading = page.get_by_role(
-            "heading", name="Private Companies", exact=True
+            "heading", name="Not-for-profit Entities", exact=True
         )
