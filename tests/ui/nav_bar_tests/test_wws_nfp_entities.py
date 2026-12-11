@@ -23,5 +23,5 @@ def test_wws_not_for_profit_entities_page_loads(page: Page, base_url):
     not_for_profit_entities.verify_page_loaded()
 
 
-"""TC-002:"""
+"""TC-002: Verify the Who We Serve Not For Profit Entities page has the expected title."""
 
