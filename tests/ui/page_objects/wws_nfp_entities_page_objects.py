@@ -25,4 +25,5 @@ class WWS_Not_For_Profit_Entities:
         expect(self.page_heading).to_be_visible() 
 
 
-    def 
+    def verify_page_title(self):
+        
