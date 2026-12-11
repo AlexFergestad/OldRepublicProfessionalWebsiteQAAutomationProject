@@ -25,3 +25,4 @@ def test_wws_not_for_profit_entities_page_loads(page: Page, base_url):
 
 """TC-002: Verify the Who We Serve Not For Profit Entities page has the expected title."""
 @pytest.mark.ui
+@pytest.mark.wws_not_for_profit_entities
