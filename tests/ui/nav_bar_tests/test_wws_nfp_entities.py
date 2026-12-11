@@ -29,6 +29,6 @@ def test_wws_not_for_profit_entities_page_loads(page: Page, base_url):
 def test_wws_not_for_profit_entities_page_title(page: Page, base_url):
     not_for_profit_entities = WWS_Not_For_Profit_Entities(page, base_url)
     not_for_profit_entities.open_page()
-    not_for_profit_entities.
+    not_for_profit_entities.verify_page_title()
 
 
