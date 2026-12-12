@@ -26,4 +26,4 @@ class WWS_Not_For_Profit_Entities:
 
 
     def verify_page_title(self):
-        
+        expect(self.page).to_have_title("Not-For-Profit Entities | Old Republic Professional")
