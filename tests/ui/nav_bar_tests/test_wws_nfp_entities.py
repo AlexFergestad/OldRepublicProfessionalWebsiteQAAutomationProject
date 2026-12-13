@@ -44,6 +44,6 @@ def test_wws_not_for_profit_entities_page_heading(page: Page, base_url):
 """TC-004: Verify the two introductory paragraphs on the Who We Serve Not For Profit Entities page are visible and contain the expected text."""
 @pytest.mark.ui
 @pytest.mark.wws_not_for_profit_entities
-def test_
+def test_wws_not_for_profit_entities_intro_paragraphs(page: Page, base_url):
 
 
