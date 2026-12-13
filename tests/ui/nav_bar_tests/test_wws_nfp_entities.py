@@ -41,5 +41,5 @@ def test_wws_not_for_profit_entities_page_heading(page: Page, base_url):
     not_for_profit_entities.verify_page_heading()
 
 
-"""TC-004: Verify """
+"""TC-004: Verify the two introductory paragraphs on the Who We Serve Not For Profit Entities page are visible and contain the expected text."""
 
