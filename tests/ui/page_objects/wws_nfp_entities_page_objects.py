@@ -37,7 +37,16 @@ class WWS_Not_For_Profit_Entities:
         expect(self.heading).to_have_text("Not-for-profit Entities")
 
     def verify_intro_paragraphs(self):
+        # Verify the first introductory paragraph
+        first_paragraph = self.page.locator(
+            "p:has-text('Old Republic Professional is proud to serve not-for-profit entities, including religious organizations, educational institutions, and charitable organizations. We understand the unique needs of these organizations and are committed to providing tailored insurance solutions that protect their assets and support their missions.')"
+        )
+        expect(first_paragraph).to_be_visible()
+
+        # Verify the second introductory paragraph
+        second_paragraph = self.page.locator(
+            "p:has-text('Our team of experienced professionals works closely with not-for-profit entities to assess their risks and develop comprehensive insurance programs that address their specific requirements. We offer a wide range of coverage options, including property, liability, directors and officers, and workers’ compensation insurance.')"
+        )
+        expect(second_paragraph).to_be_visible()
 
 
-
-        
