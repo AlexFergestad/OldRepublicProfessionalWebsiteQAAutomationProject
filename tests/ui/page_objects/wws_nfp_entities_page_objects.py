@@ -14,6 +14,7 @@ class WWS_Not_For_Profit_Entities:
         self.page_heading = page.get_by_role(
             "heading", name="Not-for-profit Entities", exact=True
         )
+        self.heasing = 
 
     def open_page(self):
         self.page.goto(self.page_url)
