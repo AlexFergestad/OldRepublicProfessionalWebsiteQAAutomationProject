@@ -36,4 +36,4 @@ class WWS_Not_For_Profit_Entities:
         expect(self.heading).to_be_visible()
         expect(self.heading).to_have_text("Not-for-profit Entities")
 
-        
+    def verify_intro_paragraphs(self):
