@@ -16,7 +16,7 @@ class WWS_Not_For_Profit_Entities:
         )
         self.heading = page.get_by_role("heading", name="Not-for-profit Entities", exact=True)
 
-        
+
 
     def open_page(self):
         self.page.goto(self.page_url)
@@ -33,6 +33,7 @@ class WWS_Not_For_Profit_Entities:
 
 
     def verify_page_heading(self):
-
+        expect(self.heading).to_be_visible()
+        expect(self.heading).to_have_text("Not-for-profit Entities")
 
         
