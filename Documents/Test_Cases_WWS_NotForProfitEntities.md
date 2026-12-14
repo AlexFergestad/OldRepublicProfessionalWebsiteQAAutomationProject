@@ -29,7 +29,7 @@
 
 ### Expected Result:
 - The page loads successfully at `who-we-serve/not-for-profit-entities`.
-- The "Not For Profit Entities" page loads as expected.
+- The "Not For Profit Entities" browser title displays as "Not-For-Profit Entities | Old Republic Professional".
 
 ### Actual Result:
 **Status**: ✅ Pass
