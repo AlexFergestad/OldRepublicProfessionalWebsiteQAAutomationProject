@@ -10,7 +10,7 @@
 
 ### Expected Result:
 - The page loads successfully at `who-we-serve/not-for-profit-entities`.
-- The "Financial Institutions" page heading is visible.
+- The "Not For Profit Entities" page loads as expected.
 
 ### Actual Result:
 **Status**: ✅ Pass
