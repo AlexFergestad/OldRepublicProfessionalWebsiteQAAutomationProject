@@ -14,4 +14,4 @@
 
 ### Actual Result:
 **Status**: ✅ Pass
-**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions::test_wws_not_for_profit_entities_page_loads`)
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_wws_not_for_profit_entities_page_loads`)
