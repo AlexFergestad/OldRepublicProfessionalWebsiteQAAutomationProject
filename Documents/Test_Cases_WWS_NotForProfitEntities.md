@@ -9,7 +9,7 @@
 2. Wait for the page to load.
 
 ### Expected Result:
-- The page loads successfully at `who-we-serve/financial-institutions`.
+- The page loads successfully at `who-we-serve/not-for-profit-entities`.
 - The "Financial Institutions" page heading is visible.
 
 ### Actual Result:
