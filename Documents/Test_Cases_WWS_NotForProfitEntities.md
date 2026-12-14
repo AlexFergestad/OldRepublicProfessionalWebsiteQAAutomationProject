@@ -48,11 +48,11 @@
 
 ### Expected Result:
 - The page loads successfully at `who-we-serve/not-for-profit-entities`.
-- The "Not For Profit Entities" browser title displays as "Not-For-Profit Entities | Old Republic Professional".
+- The "Not For Profit Entities" browser heading displays as "Not-for-profit Entities".
 
 ### Actual Result:
 **Status**: ✅ Pass
-**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_wws_not_for_profit_entities_page_title`)
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_wws_not_for_profit_entities_page_heading`)
 
 
 
