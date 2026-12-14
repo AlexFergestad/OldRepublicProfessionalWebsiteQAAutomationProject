@@ -3,3 +3,15 @@
 **Type**: Functional/Smoke
 **Preconditions**:
 - Have an internet-connected computer and a supported web browser.
+
+### Steps to Reproduce:
+1. Navigate to https://www.oldrepublicpro.com/who-we-serve/financial-institutions.
+2. Wait for the page to load.
+
+### Expected Result:
+- The page loads successfully at `who-we-serve/financial-institutions`.
+- The "Financial Institutions" page heading is visible.
+
+### Actual Result:
+**Status**: ✅ Pass
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_financial_institutions::test_wws_financial_institutions_page_loads`)
