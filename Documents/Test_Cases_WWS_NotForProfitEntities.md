@@ -17,7 +17,7 @@
 **Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_wws_not_for_profit_entities_page_loads`)
 
 
-# TC-002: Verify 
+# TC-002: Verify the Who We Serve Not For Profit Entities page has the expected title.
 **Priority**: High
 **Type**: Functional/Smoke
 **Preconditions**:
