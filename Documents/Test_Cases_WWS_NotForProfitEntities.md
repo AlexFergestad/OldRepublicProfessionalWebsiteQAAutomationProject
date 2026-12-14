@@ -17,3 +17,20 @@
 **Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_wws_not_for_profit_entities_page_loads`)
 
 
+# TC-002: Verify 
+**Priority**: High
+**Type**: Functional/Smoke
+**Preconditions**:
+- Have an internet-connected computer and a supported web browser.
+
+### Steps to Reproduce:
+1. Navigate to https://www.orprofessional.com/who-we-serve/not-for-profit-entities.
+2. Wait for the page to load.
+
+### Expected Result:
+- The page loads successfully at `who-we-serve/not-for-profit-entities`.
+- The "Not For Profit Entities" page loads as expected.
+
+### Actual Result:
+**Status**: ✅ Pass
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_wws_not_for_profit_entities_page_loads`)
