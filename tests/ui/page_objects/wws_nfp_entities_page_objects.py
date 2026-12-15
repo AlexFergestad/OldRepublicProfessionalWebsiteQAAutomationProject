@@ -45,7 +45,7 @@ class WWS_Not_For_Profit_Entities:
 
         # Verify the second introductory paragraph
         second_paragraph = self.page.locator(
-            "p:has-text('Our team of experienced professionals works closely with not-for-profit entities to assess their risks and develop comprehensive insurance programs that address their specific requirements. We offer a wide range of coverage options, including property, liability, directors and officers, and workers’ compensation insurance.')"
+            "p:has-text('Our coverage solutions have evolved through decades of underwriting experience and real-world claims activity involving nonprofit organizations and the liability exposures they face. Explore the solutions below to determine whether Old Republic Professional is the right fit for your organization.')"
         )
         expect(second_paragraph).to_be_visible()
 
