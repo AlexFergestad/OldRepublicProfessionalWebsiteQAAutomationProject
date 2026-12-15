@@ -39,7 +39,7 @@ class WWS_Not_For_Profit_Entities:
     def verify_intro_paragraphs(self):
         # Verify the first introductory paragraph
         first_paragraph = self.page.locator(
-            "p:has-text('Old Republic Professional is proud to serve not-for-profit entities, including religious organizations, educational institutions, and charitable organizations. We understand the unique needs of these organizations and are committed to providing tailored insurance solutions that protect their assets and support their missions.')"
+            "p:has-text('Old Republic Professional specializes in providing management liability solutions for not-for-profit organizations.')"
         )
         expect(first_paragraph).to_be_visible()
 
