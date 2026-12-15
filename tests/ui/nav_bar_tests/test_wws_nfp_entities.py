@@ -50,4 +50,4 @@ def test_wws_not_for_profit_entities_intro_paragraphs(page: Page, base_url):
     not_for_profit_entities.verify_intro_paragraphs()
 
 
-"""TC-005: Verify"""
+"""TC-005: Verify the Coverage Area Tiles on the Who We Serve Not For Profit Entities page are visible and contain the expected text."""
