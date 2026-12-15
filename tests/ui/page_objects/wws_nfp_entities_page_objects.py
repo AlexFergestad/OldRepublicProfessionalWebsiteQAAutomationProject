@@ -37,16 +37,17 @@ class WWS_Not_For_Profit_Entities:
         expect(self.heading).to_have_text("Not-for-profit Entities")
 
     def verify_intro_paragraphs(self):
-        # Verify the first introductory paragraph
-        first_paragraph = self.page.locator(
-            "p:has-text('Old Republic Professional specializes in providing management liability solutions for not-for-profit organizations.')"
-        )
+        # First intro text (span with inline styles, no class)
+        first_paragraph = self.page.locator("span").filter(
+            has_text="Old Republic Professional specializes in providing management liability solutions"
+        ).last
         expect(first_paragraph).to_be_visible()
+        expect(first_paragraph).to_contain_text("not-for-profit organizations")
 
-        # Verify the second introductory paragraph
-        second_paragraph = self.page.locator(
-            "p:has-text('Our coverage solutions have evolved through decades of underwriting experience and real-world claims activity involving nonprofit organizations and the liability exposures they face. Explore the solutions below to determine whether Old Republic Professional is the right fit for your organization.')"
+        # Second intro text (div with the right-column class)
+        second_paragraph = self.page.locator("div.pwr-sec-txt__right").filter(
+            has_text="Our coverage solutions have evolved through decades of underwriting experience"
         )
         expect(second_paragraph).to_be_visible()
-
+        expect(second_paragraph).to_contain_text("right fit for your organization")
 
