@@ -67,7 +67,7 @@
 
 ### Expected Result:
 - The page loads successfully at `who-we-serve/not-for-profit-entities`.
-- The "Not For Profit Entities" browser heading displays as "Not-for-profit Entities".
+- The two introductory paragraphs have the correct text.
 
 ### Actual Result:
 **Status**: ✅ Pass
