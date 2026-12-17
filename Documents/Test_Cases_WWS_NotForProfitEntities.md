@@ -86,7 +86,7 @@
 
 ### Expected Result:
 - The page loads successfully at `who-we-serve/not-for-profit-entities`.
-- The two introductory paragraphs have the correct text.
+- The tiles navigate to the correct urls and have the correct texts.
 
 ### Actual Result:
 **Status**: ✅ Pass
