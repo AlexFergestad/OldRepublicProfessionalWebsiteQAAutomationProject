@@ -55,20 +55,25 @@ class WWS_Not_For_Profit_Entities:
 
 
     def verify_coverage_area_tiles(self):
+        buttons = [
+            ("View ORPROtect Coverage Details", "https://www.orprofessional.com/coverages/solutions/orprotect"),
+            ("View Excess Coverage Details", "https://www.orprofessional.com/coverages/solutions/excess"),
+            ("View D&O Coverage Details", "https://www.orprofessional.com/coverages/directors-and-officers-liability"),
+            ("View Altru Coverage Details", "https://www.orprofessional.com/coverages/solutions/altru"),
+        ]
 
-        orprotect_coverage_details_button = self.page.get_by_role("button", name="View ORPROtect Coverage Details", exact=True)
-        expect(self.view_orprotect_coverage_details_button).to_be_visible()
-        expect(self.view_orprotect_coverage_details_button).to_have_text("View ORPROtect Coverage Details")
-        expect(self.view_orprotect_coverage_details_button).to_have_attribute(
-            "href", "https://www.orprofessional.com/coverages/solutions/orprotect"
-        )
+        for button_name, expected_url in buttons:
+            button = self.page.get_by_role("button", name=button_name, exact=True)
 
-        self.view_orprotect_coverage_details_button.click()
-        expect(self.page).to_have_url("https://www.orprofessional.com/coverages/solutions/orprotect")
-        self.page.go_back()
-        self.page.wait_for_load_state("domcontentloaded")
+            button.scroll_into_view_if_needed()
+            expect(button, f"'{button_name}' button not visible").to_be_visible()
+            expect(button).to_have_text(button_name)
+            expect(button).to_have_attribute("href", expected_url)
 
-
+            button.click()
+            expect(self.page, f"Wrong URL after clicking '{button_name}'").to_have_url(expected_url)
+            self.page.go_back()
+            self.page.wait_for_load_state("domcontentloaded")
 
 
     def verify_connect_with_us_section(self):
