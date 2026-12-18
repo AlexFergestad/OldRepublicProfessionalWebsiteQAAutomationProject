@@ -52,4 +52,8 @@ class WWS_Not_For_Profit_Entities:
         expect(second_paragraph).to_contain_text("right fit for your organization")
 
     def verify_connect_with_us_section(self):
-        
+        connect_with_us_section = self.page.locator("div.pwr-sec-txt__right").filter(
+            has_text="Connect With Us"
+        )
+        expect(connect_with_us_section).to_be_visible()
+        expect(connect_with_us_section).to_contain_text("Connect With Us")
