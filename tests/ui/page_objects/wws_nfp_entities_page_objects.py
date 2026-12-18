@@ -15,7 +15,7 @@ class WWS_Not_For_Profit_Entities:
             "heading", name="Not-for-profit Entities", exact=True
         )
         self.heading = page.get_by_role("heading", name="Not-for-profit Entities", exact=True)
-
+        self.view_private_company_team_button = page.get_by_role("button", name="View Private Company Team", exact=True)
 
 
     def open_page(self):
