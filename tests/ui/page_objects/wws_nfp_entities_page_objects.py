@@ -53,8 +53,8 @@ class WWS_Not_For_Profit_Entities:
 
     def verify_connect_with_us_section(self):
         expect(self.page.get_by_role("heading", name="Connect With Us")).to_be_visible()
-        expect(self.view_financial_institutions_underwriters_btn).to_be_visible()
-        self.view_financial_institutions_underwriters_btn.click()
+        expect(self.view_company_team_btn).to_be_visible()
+        self.view_company_team_btn.click()
         expect(self.page).to_have_url("https://www.orprofessional.com/team?filter=financial-institutions-underwriters")
                         
         # Waits for the page to load and the animation to end
