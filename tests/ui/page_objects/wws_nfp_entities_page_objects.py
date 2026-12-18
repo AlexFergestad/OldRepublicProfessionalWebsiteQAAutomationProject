@@ -51,6 +51,10 @@ class WWS_Not_For_Profit_Entities:
         expect(second_paragraph).to_be_visible()
         expect(second_paragraph).to_contain_text("right fit for your organization")
 
+
+
+
+
     def verify_connect_with_us_section(self):
         expect(self.page.get_by_role("heading", name="Connect With Us")).to_be_visible()
         expect(self.view_private_company_team_button).to_be_visible()
