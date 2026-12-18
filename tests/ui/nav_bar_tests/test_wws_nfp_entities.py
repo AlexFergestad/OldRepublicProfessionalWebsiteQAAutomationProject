@@ -60,4 +60,4 @@ def test_wws_not_for_profit_entities_coverage_area_tiles(page: Page, base_url):
 
 
 
-"""TC-006:"""
+"""TC-006: Verify"""
