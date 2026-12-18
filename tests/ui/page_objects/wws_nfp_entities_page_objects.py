@@ -57,3 +57,6 @@ class WWS_Not_For_Profit_Entities:
         )
         expect(connect_with_us_section).to_be_visible()
         expect(connect_with_us_section).to_contain_text("Connect With Us")
+
+
+
