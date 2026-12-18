@@ -54,7 +54,7 @@ class WWS_Not_For_Profit_Entities:
 
 
 
-    def verify_coverage_solutions_section(self):
+    def verify_coverage_area_tiles(self):
 
         orprotect_coverage_details_button = self.page.get_by_role("button", name="View ORPROtect Coverage Details", exact=True)
         expect(self.view_orprotect_coverage_details_button).to_be_visible()
