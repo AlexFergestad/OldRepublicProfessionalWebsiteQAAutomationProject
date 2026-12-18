@@ -68,4 +68,4 @@ def test_wws_not_for_profit_entities_connect_with_us(page: Page, base_url):
     not_for_profit_entities.verify_connect_with_us_section()
 
 
-"""TC-007: """
+"""TC-007: Verify the Other Segments We Serve Tiles on the Who We Serve Not For Profit Entities page are visible and contain the expected text."""
