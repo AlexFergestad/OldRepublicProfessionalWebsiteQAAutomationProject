@@ -55,9 +55,19 @@ class WWS_Not_For_Profit_Entities:
 
     def verify_coverage_solutions_section(self):
 
+        orprotect_tile_btn = 
+        expect(self.view_orprotect_coverage_details_button).to_be_visible()
+        expect(self.view_orprotect_coverage_details_button).to_have_text("View ORPROtect Coverage Details")
+        expect(self.view_orprotect_coverage_details_button).to_have_attribute(
+            "href", "https://www.orprofessional.com/coverages/solutions/orprotect"
+        )
+
+        self.view_orprotect_coverage_details_button.click()
+        expect(self.page).to_have_url("https://www.orprofessional.com/coverages/solutions/orprotect")
+        self.page.go_back()
+        self.page.wait_for_load_state("domcontentloaded")
 
 
-        
 
 
     def verify_connect_with_us_section(self):
