@@ -52,11 +52,15 @@ class WWS_Not_For_Profit_Entities:
         expect(second_paragraph).to_contain_text("right fit for your organization")
 
     def verify_connect_with_us_section(self):
-        connect_with_us_section = self.page.locator("div.pwr-sec-txt__right").filter(
-            has_text="Connect With Us"
-        )
-        expect(connect_with_us_section).to_be_visible()
-        expect(connect_with_us_section).to_contain_text("Connect With Us")
+        expect(self.page.get_by_role("heading", name="Connect With Us")).to_be_visible()
+        expect(self.view_financial_institutions_underwriters_btn).to_be_visible()
+        self.view_financial_institutions_underwriters_btn.click()
+        expect(self.page).to_have_url("https://www.orprofessional.com/team?filter=financial-institutions-underwriters")
+                        
+        # Waits for the page to load and the animation to end
+        self.page.wait_for_timeout(2000)
+                
+        self.page.go_back()
 
 
 
