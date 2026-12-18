@@ -56,7 +56,7 @@ class WWS_Not_For_Profit_Entities:
 
     def verify_coverage_solutions_section(self):
 
-        orprotect_tile_btn = self.page.get_by_role("button", name="View ORPROtect Coverage Details", exact=True)
+        orprotect_coverage_details_button = self.page.get_by_role("button", name="View ORPROtect Coverage Details", exact=True)
         expect(self.view_orprotect_coverage_details_button).to_be_visible()
         expect(self.view_orprotect_coverage_details_button).to_have_text("View ORPROtect Coverage Details")
         expect(self.view_orprotect_coverage_details_button).to_have_attribute(
