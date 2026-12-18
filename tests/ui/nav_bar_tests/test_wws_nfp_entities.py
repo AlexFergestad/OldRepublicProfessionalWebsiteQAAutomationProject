@@ -71,4 +71,5 @@ def test_wws_not_for_profit_entities_connect_with_us(page: Page, base_url):
 """TC-007: Verify the Other Segments We Serve Tiles on the Who We Serve Not For Profit Entities page are visible and contain the expected text."""
 @pytest.mark.ui
 @pytest.mark.wws_not_for_profit_entities
-def test_
+def test_wws_not_for_profit_entities_other_segments_tiles(page: Page, base_url):
+    
