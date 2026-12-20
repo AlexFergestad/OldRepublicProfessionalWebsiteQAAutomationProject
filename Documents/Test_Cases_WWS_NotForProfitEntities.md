@@ -106,7 +106,7 @@
 
 ### Expected Result:
 - The page loads successfully at `who-we-serve/not-for-profit-entities`.
-- The "Connect With Us" button navigates to the correct url.
+- The "View Private Company Team" button navigates to the correct url.
 
 ### Actual Result:
 **Status**: ✅ Pass
