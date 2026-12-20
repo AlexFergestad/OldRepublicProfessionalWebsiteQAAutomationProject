@@ -89,21 +89,20 @@ class WWS_Not_For_Profit_Entities:
 
 
     def verify_other_segments_tiles(self):
-        buttons = [
-            ("Private Companies", "https://www.orprofessional.com/team?filter=public-company-underwriters"),
-            ("Public Companies", "https://www.orprofessional.com/team?filter=private-company-underwriters"),
-            ("Financial Institutions", "https://www.orprofessional.com/team?filter=real-estate-underwriters"),
+        tiles = [
+            ("Private Companies", "https://www.orprofessional.com/en/who-we-serve/private-companies"),
+            ("Public Companies", "https://www.orprofessional.com/who-we-serve/public-companies"),
+            ("Financial Institutions", "https://www.orprofessional.com/who-we-serve/financial-institutions"),
         ]
 
-        for button_name, expected_url in buttons:
-            button = self.page.get_by_role("button", name=button_name, exact=True)
+        for name, expected_url in tiles:
+            tile = self.page.locator("a.pwr-image-box").filter(has_text=name)
 
-            button.scroll_into_view_if_needed()
-            expect(button, f"'{button_name}' button not visible").to_be_visible()
-            expect(button).to_have_text(button_name)
-            expect(button).to_have_attribute("href", expected_url)
+            tile.scroll_into_view_if_needed()
+            expect(tile, f"'{name}' tile not visible").to_be_visible()
+            expect(tile).to_have_attribute("href", expected_url)
 
-            button.click()
-            expect(self.page, f"Wrong URL after clicking '{button_name}'").to_have_url(expected_url)
+            tile.click()
+            expect(self.page, f"Wrong URL after clicking '{name}'").to_have_url(expected_url)
             self.page.go_back()
             self.page.wait_for_load_state("domcontentloaded")
