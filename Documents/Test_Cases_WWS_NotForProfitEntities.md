@@ -93,7 +93,11 @@
 **Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_wws_not_for_profit_entities_coverage_area_tiles`)
 
 
-# TC-006: Verify the Other Segments We Serve Tiles on the Who We Serve Not For Profit Entities page are visible and contain the expected text.
+
+
+
+
+# TC-007: Verify the Other Segments We Serve Tiles on the Who We Serve Not For Profit Entities page are visible and contain the expected text.
 **Priority**: High
 **Type**: Functional/Smoke
 **Preconditions**:
@@ -102,10 +106,11 @@
 ### Steps to Reproduce:
 1. Navigate to https://www.orprofessional.com/who-we-serve/not-for-profit-entities.
 2. Wait for the page to load.
+3. Scroll down to the "Other Segments We Serve" section.
 
 ### Expected Result:
 - The page loads successfully at `who-we-serve/not-for-profit-entities`.
-- The tiles navigate to the correct urls and have the correct texts.
+- The three tiles: private, public, and financial institutions tiles' texts are correct and lead to the correct url.
 
 ### Actual Result:
 **Status**: ✅ Pass
