@@ -106,3 +106,8 @@ class WWS_Not_For_Profit_Entities:
             expect(self.page, f"Wrong URL after clicking '{name}'").to_have_url(expected_url)
             self.page.go_back()
             self.page.wait_for_load_state("domcontentloaded")
+
+
+
+
+
