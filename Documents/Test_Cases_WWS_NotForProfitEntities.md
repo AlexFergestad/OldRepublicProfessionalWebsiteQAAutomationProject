@@ -102,11 +102,11 @@
 ### Steps to Reproduce:
 1. Navigate to https://www.orprofessional.com/who-we-serve/not-for-profit-entities.
 2. Wait for the page to load.
-3. Scroll down to the "Other Segments We Serve" section.
+3. Scroll down to the "Connect With Us" section.
 
 ### Expected Result:
 - The page loads successfully at `who-we-serve/not-for-profit-entities`.
-- The three tiles: private companies, public companies, and financial institutions tiles' texts are correct and lead to the correct url.
+- The "Connect With Us" button navigates to the correct url.
 
 ### Actual Result:
 **Status**: ✅ Pass
