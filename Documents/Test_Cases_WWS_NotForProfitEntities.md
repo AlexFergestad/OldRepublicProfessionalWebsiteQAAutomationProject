@@ -93,7 +93,7 @@
 **Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_wws_not_for_profit_entities_coverage_area_tiles`)
 
 
-# TC-006: Verify
+# TC-006: Verify the Connect With Us section on the Who We Serve Not For Profit Entities page is visible and contains the expected text.
 **Priority**: High
 **Type**: Functional/Smoke
 **Preconditions**:
