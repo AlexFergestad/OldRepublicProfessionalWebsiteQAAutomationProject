@@ -110,7 +110,7 @@
 
 ### Actual Result:
 **Status**: ✅ Pass
-**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_`)
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_wws_not_for_profit_entities_connect_with_us`)
 
 
 # TC-007: Verify the Other Segments We Serve Tiles on the Who We Serve Not For Profit Entities page are visible and contain the expected text.
