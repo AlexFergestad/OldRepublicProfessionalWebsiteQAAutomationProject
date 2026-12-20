@@ -88,4 +88,23 @@ class WWS_Not_For_Profit_Entities:
         self.page.go_back()
 
 
-    def 
+    def verify_other_segments_tiles(self):
+        buttons = [
+            ("View Public Company Team", "https://www.orprofessional.com/team?filter=public-company-underwriters"),
+            ("View Private Company Team", "https://www.orprofessional.com/team?filter=private-company-underwriters"),
+            ("View Real Estate Team", "https://www.orprofessional.com/team?filter=real-estate-underwriters"),
+            ("View Construction Team", "https://www.orprofessional.com/team?filter=construction-underwriters"),
+        ]
+
+        for button_name, expected_url in buttons:
+            button = self.page.get_by_role("button", name=button_name, exact=True)
+
+            button.scroll_into_view_if_needed()
+            expect(button, f"'{button_name}' button not visible").to_be_visible()
+            expect(button).to_have_text(button_name)
+            expect(button).to_have_attribute("href", expected_url)
+
+            button.click()
+            expect(self.page, f"Wrong URL after clicking '{button_name}'").to_have_url(expected_url)
+            self.page.go_back()
+            self.page.wait_for_load_state("domcontentloaded")
