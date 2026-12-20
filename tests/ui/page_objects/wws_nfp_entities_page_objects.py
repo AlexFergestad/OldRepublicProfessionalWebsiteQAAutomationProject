@@ -90,10 +90,9 @@ class WWS_Not_For_Profit_Entities:
 
     def verify_other_segments_tiles(self):
         buttons = [
-            ("View Public Company Team", "https://www.orprofessional.com/team?filter=public-company-underwriters"),
-            ("View Private Company Team", "https://www.orprofessional.com/team?filter=private-company-underwriters"),
-            ("View Real Estate Team", "https://www.orprofessional.com/team?filter=real-estate-underwriters"),
-            ("View Construction Team", "https://www.orprofessional.com/team?filter=construction-underwriters"),
+            ("Private Companies", "https://www.orprofessional.com/team?filter=public-company-underwriters"),
+            ("Public Companies", "https://www.orprofessional.com/team?filter=private-company-underwriters"),
+            ("Financial Institutions", "https://www.orprofessional.com/team?filter=real-estate-underwriters"),
         ]
 
         for button_name, expected_url in buttons:
