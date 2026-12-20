@@ -110,7 +110,7 @@
 
 ### Expected Result:
 - The page loads successfully at `who-we-serve/not-for-profit-entities`.
-- The three tiles: private, public, and financial institutions tiles' texts are correct and lead to the correct url.
+- The three tiles: private companies, public companies, and financial institutions tiles' texts are correct and lead to the correct url.
 
 ### Actual Result:
 **Status**: ✅ Pass
