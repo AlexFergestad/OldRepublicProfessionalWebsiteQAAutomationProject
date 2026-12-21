@@ -108,6 +108,6 @@ class WWS_Not_For_Profit_Entities:
             self.page.wait_for_load_state("domcontentloaded")
 
 
-
+    def verify_
 
 
