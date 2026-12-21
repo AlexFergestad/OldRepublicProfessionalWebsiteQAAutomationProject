@@ -80,4 +80,8 @@ def test_wws_not_for_profit_entities_other_segments_tiles(page: Page, base_url):
 """TC-008: Verify the Performance of the Not-For-Profit Entities Page."""
 @pytest.mark.ui
 @pytest.mark.wws_not_for_profit_entities
-def test_performance_wws_not_for_profit_entities(page: Page, base_url)
+def test_performance_wws_not_for_profit_entities(page: Page, base_url):
+""
+""
+""
+""
