@@ -162,7 +162,7 @@
 ### Steps to Reproduce:
 1. Navigate to https://www.orprofessional.com/who-we-serve/not-for-profit-entities.
 2. Wait for the page to load.
-3. Scroll down to the "Other Segments We Serve" section.
+3. Run axe accessibility checks on the page.
 
 ### Expected Result:
 - The page loads successfully at `who-we-serve/not-for-profit-entities`.
