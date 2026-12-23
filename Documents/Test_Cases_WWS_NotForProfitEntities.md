@@ -148,4 +148,6 @@
 - The page loads successfully at `who-we-serve/not-for-profit-entities`.
 - The three tiles: private companies, public companies, and financial institutions tiles' texts are correct and lead to the correct url.
 
-
+### Actual Result:
+**Status**: ✅ Pass
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_not_for_profit_entities_other_segments_tiles`)
