@@ -94,5 +94,3 @@ def test_accessibility_wws_not_for_profit_entities(page: Page, base_url):
     not_for_profit_entities.open_page()
     not_for_profit_entities.verify_acccessibility_nfp()
 
-
-
