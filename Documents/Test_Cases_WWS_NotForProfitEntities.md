@@ -132,3 +132,5 @@
 **Status**: ✅ Pass
 **Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_not_for_profit_entities_other_segments_tiles`)
 
+
+# TC-008: 
