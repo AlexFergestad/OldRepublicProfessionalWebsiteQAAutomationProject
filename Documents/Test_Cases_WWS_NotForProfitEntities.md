@@ -154,5 +154,21 @@
 
 
 # TC-009: Verify the Accessibility of the Not-For-Profit Entities page.
+**Priority**: High
+**Type**: Functional/Smoke
+**Preconditions**:
+- Have an internet-connected computer and a supported web browser.
 
+### Steps to Reproduce:
+1. Navigate to https://www.orprofessional.com/who-we-serve/not-for-profit-entities.
+2. Wait for the page to load.
+3. Scroll down to the "Other Segments We Serve" section.
+
+### Expected Result:
+- The page loads successfully at `who-we-serve/not-for-profit-entities`.
+- The three tiles: private companies, public companies, and financial institutions tiles' texts are correct and lead to the correct url.
+
+### Actual Result:
+**Status**: ✅ Pass
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_performance_wws_not_for_profit_entities`)
 
