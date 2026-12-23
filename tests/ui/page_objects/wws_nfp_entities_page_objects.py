@@ -173,7 +173,24 @@ class WWS_Not_For_Profit_Entities:
 
 
     def verify_acccessibility_nfp(self):
-
+        results = Axe().run(self.page)
+        violations = results.response["violations"]
+        known_violations = {"color-contrast", "input-button-name", "link-name"}
+        critical_violations = [
+            violation
+            for violation in violations
+            if violation["impact"] in ("critical", "serious")
+            and violation["id"] not in known_violations
+            ]
+                
+        assert not critical_violations, (
+            f"Found {len(critical_violations)} new critical/serious accessibility "
+            "violation(s): "
+            + "\n".join(
+                f"  - {violation['id']}: {violation['description']}"
+                for violation in critical_violations
+            )
+        )
 
 
 
