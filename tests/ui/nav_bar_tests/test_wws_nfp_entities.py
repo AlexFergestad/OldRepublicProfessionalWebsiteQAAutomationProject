@@ -91,6 +91,6 @@ def test_performance_wws_not_for_profit_entities(page: Page, base_url):
 @pytest.mark.wws_not_for_profit_entities
 def test_accessibility_wws_not_for_profit_entities(page: Page, base_url):
     not_for_profit_entities = WWS_Not_For_Profit_Entities(page, base_url)
-
+    not_for_profit_entities.open_page()
 
 
