@@ -145,8 +145,10 @@
 3. Scroll down to the "Other Segments We Serve" section.
 
 ### Expected Result:
-- The page loads successfully at `who-we-serve/not-for-profit-entities`.
-- The three tiles: private companies, public companies, and financial institutions tiles' texts are correct and lead to the correct url.
+- Page load time is less than 3,000 ms.
+- First Contentful Paint is less than 2,000 ms.
+- Largest Contentful Paint is less than 2,500 ms when the browser provides the metric.
+- Cumulative Layout Shift is less than 0.1.
 
 ### Actual Result:
 **Status**: ✅ Pass
