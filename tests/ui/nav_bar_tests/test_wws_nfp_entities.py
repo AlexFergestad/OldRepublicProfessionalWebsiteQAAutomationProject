@@ -89,3 +89,4 @@ def test_performance_wws_not_for_profit_entities(page: Page, base_url):
 """TC-009: Verify the Accessibility of the Not-For-Profit Entities page."""
 @pytest.mark.ui
 @pytest.mark.wws_not_for_profit_entities
+def test_accessibility_wws_not_for_profit_entities
