@@ -134,6 +134,18 @@
 
 
 # TC-008: Verify the Performance of the Not-For-Profit Entities Page.
+**Priority**: High
+**Type**: Functional/Smoke
+**Preconditions**:
+- Have an internet-connected computer and a supported web browser.
 
+### Steps to Reproduce:
+1. Navigate to https://www.orprofessional.com/who-we-serve/not-for-profit-entities.
+2. Wait for the page to load.
+3. Scroll down to the "Other Segments We Serve" section.
+
+### Expected Result:
+- The page loads successfully at `who-we-serve/not-for-profit-entities`.
+- The three tiles: private companies, public companies, and financial institutions tiles' texts are correct and lead to the correct url.
 
 
