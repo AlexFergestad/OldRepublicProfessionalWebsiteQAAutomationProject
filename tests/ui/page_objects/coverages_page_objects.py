@@ -27,7 +27,22 @@ class Coverages:
         "path": "/who-we-serve/not-for-profit-entities",
         "description": "not-for-profit organizations",
         },
-        "Employment Practices Liability"
+        "Employment Practices Liability": {
+        "tab": "tab4",
+        "path": "/who-we-serve/not-for-profit-entities",
+        "description": "not-for-profit organizations",
+        },
+        "Crime/Fidelity": {
+        "tab": "tab4",
+        "path": "/who-we-serve/not-for-profit-entities",
+        "description": "not-for-profit organizations",
+        },
+        "Claims": {
+        "tab": "tab4",
+        "path": "/who-we-serve/not-for-profit-entities",
+        "description": "not-for-profit organizations",
+        }
+        
     }
 
     def __init__(self, page: Page, base_url: str):
