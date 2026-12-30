@@ -3,6 +3,9 @@ import pytest
 from playwright.sync_api import Page, expect
 from axe_playwright_python.sync_playwright import Axe
 
+# Page Objects - relative import from same ui folder
+from tests.ui.page_objects.nav_bar_page_objects import NavigationMenu
+
 
 """
 
@@ -17,9 +20,9 @@ has the expected coverage details sections, working Our Solutions and learn more
 
 def open_coverage(page: Page, base_url: str):
     page.goto(base_url)
-    NavigationMenu(page).navigate_to_nav_bar_item("Who We Serve")
+    NavigationMenu(page).navigate_to_nav_bar_item("Coverages")
     page.wait_for_load_state("networkidle")
-    return Who_We_Serve(page, base_url)
+    return Coverages(page, base_url)
 
 
 """TC-001"""
