@@ -1,5 +1,7 @@
+import playwright
 import pytest
-from playwright.sync_api import Page
+from playwright.sync_api import Page, expect
+from axe_playwright_python.sync_playwright import Axe
 
 
 """
