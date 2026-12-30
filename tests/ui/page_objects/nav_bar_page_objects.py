@@ -18,7 +18,7 @@ class NavigationMenu:
 
         # New Website page objects
         self.who_we_serve_link = page.get_by_role("menuitem", name="Who We Serve").first
-        self.coverages_link = 
+        self.coverages_link = page.get_by_role("menuitem", name="Coverages").first
     
     def navigate_to_nav_bar_item(self, item_name: str):
         """Navigate to a specific navigation item by name"""
