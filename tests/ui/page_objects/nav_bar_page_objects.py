@@ -35,6 +35,8 @@ class NavigationMenu:
             self.commercial_crime_link.click()
         elif item_name == "who we serve":
             self.who_we_serve_link.click()
+        elif item_name == "Coverages":
+            self.coverages_link.click()
         else:
             raise ValueError(f"Navigation item '{item_name}' not found in the navigation menu.")
         
