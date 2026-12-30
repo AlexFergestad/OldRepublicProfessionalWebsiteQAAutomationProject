@@ -15,5 +15,11 @@ has the expected coverage details sections, working Our Solutions and learn more
 """
 
 
+def open_coverage(page: Page, base_url: str):
+    page.goto(base_url)
+    NavigationMenu(page).navigate_to_nav_bar_item("Who We Serve")
+    page.wait_for_load_state("networkidle")
+    return Who_We_Serve(page, base_url)
+
 
 """TC-001"""
