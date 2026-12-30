@@ -6,6 +6,7 @@ from pytest_playwright.pytest_playwright import page
 
 class Coverages:
 
+    def __init__(self, page: Page, base_url: str):
+        self.page = page
+        self.base_url = base_url.rstrip("/")
 
-
-    
