@@ -29,4 +29,4 @@ def open_coverage(page: Page, base_url: str):
 @pytest.mark.ui
 @pytest.mark.coverages
 def test_coverages_page_loads(page: Page, base_url):
-    coverages = coverages(page, base_url)
+    coverages = Coverages(page, base_url)
