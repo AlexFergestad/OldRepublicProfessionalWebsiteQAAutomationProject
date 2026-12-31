@@ -30,4 +30,4 @@ def test_coverages_page_loads(page: Page, base_url):
     coverages.verify_page_loaded()
 
 
-"""TC-002: Verify """
+"""TC-002: Verify the Coverages page """
