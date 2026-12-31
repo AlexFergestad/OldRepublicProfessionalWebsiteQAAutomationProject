@@ -31,4 +31,4 @@ def open_coverage(page: Page, base_url: str):
 def test_coverages_page_loads(page: Page, base_url):
     coverages = Coverages(page, base_url)
     not_for_profit_entities.open_page()
-        not_for_profit_entities.verify_page_loaded()
+    not_for_profit_entities.verify_page_loaded()
