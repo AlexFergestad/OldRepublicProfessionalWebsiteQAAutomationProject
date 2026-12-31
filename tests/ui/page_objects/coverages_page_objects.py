@@ -5,6 +5,8 @@ from playwright.sync_api import Page, expect
 from pytest_playwright.pytest_playwright import page
 
 class Coverages:
+    
+    PAGE_PATH = "/who-we-serve/not-for-profit-entities"
 
     SECTIONS = {
         "Explore Coverages": {
