@@ -19,11 +19,6 @@ has the expected coverage details sections, working Our Solutions and learn more
 """
 
 
-def open_coverage(page: Page, base_url: str):
-    page.goto(base_url)
-    NavigationMenu(page).navigate_to_nav_bar_item("Coverages")
-    page.wait_for_load_state("networkidle")
-    return Coverages(page, base_url)
 
 
 """TC-001: Verify the Coverages page loads correctly."""
