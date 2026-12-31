@@ -57,5 +57,6 @@ class Coverages:
         self.page.wait_for_load_state("networkidle")
 
     def verify_page_loaded(self):
-        pass
+        expect(self.page).to_have_url(re.compile(re.escape(self.PAGE_PATH) + r"/?$"))
+        expect(self.page_heading).to_be_visible()
 
