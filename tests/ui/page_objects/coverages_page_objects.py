@@ -6,7 +6,7 @@ from pytest_playwright.pytest_playwright import page
 
 class Coverages:
     
-    PAGE_PATH = "/who-we-serve/not-for-profit-entities"
+    PAGE_PATH = "/orprofessional.com/coverages"
 
     SECTIONS = {
         "Explore Coverages": {
