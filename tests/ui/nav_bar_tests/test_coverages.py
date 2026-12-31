@@ -25,7 +25,7 @@ def open_coverage(page: Page, base_url: str):
     return Coverages(page, base_url)
 
 
-"""TC-001: Verify"""
+"""TC-001: Verify the Coverage page loads correctly."""
 
 
 
