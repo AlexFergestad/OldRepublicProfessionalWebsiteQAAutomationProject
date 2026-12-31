@@ -26,6 +26,7 @@ def open_coverage(page: Page, base_url: str):
 
 
 """TC-001: Verify the Coverages page loads correctly."""
-
+@pytest.mark.ui
+@pytest.mark.wws_not_for_profit_entities
 
 
