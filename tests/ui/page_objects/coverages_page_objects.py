@@ -56,7 +56,7 @@ class Coverages:
         self.page.goto(self.page_url)
         self.page.wait_for_load_state("networkidle")
 
-    def verify_page_loaded()
+    def verify_page_loaded(self):
 
 
 
