@@ -47,6 +47,7 @@ class Coverages:
 
     def __init__(self, page: Page, base_url: str):
         self.page = page
+        self.page_url = f"{base_url.rstrip('/')}{self.PAGE_PATH}"
         self.base_url = base_url.rstrip("/")
 
     def open_page(self):
