@@ -49,6 +49,10 @@ class Coverages:
         self.page = page
         self.base_url = base_url.rstrip("/")
 
+    def open_page(self):
+        self.page.goto(self.page_url)
+        self.page.wait_for_load_state("networkidle")
+
 
 
 
