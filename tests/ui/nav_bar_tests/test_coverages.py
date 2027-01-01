@@ -36,4 +36,4 @@ def test_coverages_page_loads(page: Page, base_url):
 def test_coverages_page_title(page: Page, base_url):
     coverages = Coverages(page, base_url)
     coverages.open_page()
-    coverages.
+    coverages.verify_page_title()
