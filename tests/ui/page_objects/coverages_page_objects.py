@@ -61,4 +61,4 @@ class Coverages:
         expect(self.page_heading).to_be_visible()
 
     def verify_page_title(self):
-        expect(self.page).to_have_title("Not-For-Profit Entities | Old Republic Professional")
+        expect(self.page).to_have_title("Coverages | Old Republic Professional")
