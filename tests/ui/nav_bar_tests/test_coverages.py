@@ -34,5 +34,5 @@ def test_coverages_page_loads(page: Page, base_url):
 @pytest.mark.ui
 @pytest.mark.coverages
 def test_coverages_page_title(page: Page, base_url):
-
+    coverages = Coverages(page, base_url)
 
