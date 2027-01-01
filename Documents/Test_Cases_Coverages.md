@@ -1,4 +1,4 @@
-# TC-001: Verify
+# TC-001: Verify the Coverages page loads correctly.
 
 
 
