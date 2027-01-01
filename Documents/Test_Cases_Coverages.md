@@ -10,8 +10,8 @@
 2. Wait for the page to load.
 
 ### Expected Result:
-- The page loads successfully at `who-we-serve/not-for-profit-entities`.
-- The "Not For Profit Entities" page loads as expected.
+- The page loads successfully at `orprofessional.com/coverages`.
+- The "" page loads as expected.
 
 ### Actual Result:
 **Status**: ✅ Pass
