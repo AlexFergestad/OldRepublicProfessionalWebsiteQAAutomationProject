@@ -62,3 +62,8 @@ class Coverages:
 
     def verify_page_title(self):
         expect(self.page).to_have_title("Coverages | Old Republic Professional")
+
+
+
+
+
