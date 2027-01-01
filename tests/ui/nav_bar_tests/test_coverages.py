@@ -37,3 +37,8 @@ def test_coverages_page_title(page: Page, base_url):
     coverages = Coverages(page, base_url)
     coverages.open_page()
     coverages.verify_page_title()
+
+
+
+
+    
