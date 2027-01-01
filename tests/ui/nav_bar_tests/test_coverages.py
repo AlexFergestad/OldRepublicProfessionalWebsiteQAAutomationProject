@@ -33,6 +33,6 @@ def test_coverages_page_loads(page: Page, base_url):
 """TC-002: Verify the Coverages page has the expected title."""
 @pytest.mark.ui
 @pytest.mark.coverages
-def test_
+def test_coverages_page_title()
 
 
