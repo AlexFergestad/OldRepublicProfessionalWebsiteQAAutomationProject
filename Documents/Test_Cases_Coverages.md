@@ -14,7 +14,7 @@
 
 ### Actual Result:
 **Status**: ✅ Pass
-**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_`)
+**Automated**: Yes (`tests/ui/nav_bar_tests/test_wws_nfp_entities::test_coverages_page_loads`)
 
 
 
