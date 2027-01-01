@@ -5,7 +5,7 @@
 - Have an internet-connected computer and a supported web browser.
 
 ### Steps to Reproduce:
-1. Navigate to https://www.orprofessional.com/who-we-serve/not-for-profit-entities.
+1. Navigate to https://www.orprofessional.com/.
 2. Wait for the page to load.
 
 ### Expected Result:
