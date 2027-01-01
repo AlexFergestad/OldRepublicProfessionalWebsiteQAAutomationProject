@@ -7,7 +7,7 @@
 ### Steps to Reproduce:
 1. Navigate to https://www.orprofessional.com/.
 2. Select the "Coverages" button in the nav bar. 
-2. Wait for the page to load.
+3. Wait for the page to load.
 
 ### Expected Result:
 - The page loads successfully at `orprofessional.com/coverages`.
