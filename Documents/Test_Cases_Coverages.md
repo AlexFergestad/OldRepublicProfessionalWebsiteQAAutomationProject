@@ -11,7 +11,7 @@
 
 ### Expected Result:
 - The page loads successfully at `orprofessional.com/coverages`.
-- The "" page loads as expected.
+- The "Coverages" page loads as expected.
 
 ### Actual Result:
 **Status**: ✅ Pass
